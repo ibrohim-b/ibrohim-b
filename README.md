@@ -166,7 +166,7 @@
   <a href="https://www.instagram.com/ibo.bahritidinov/" title="Instagram">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://ibrohim-b.github.io" title="Portfolio">
+  <a href="https://ibrohim.work" title="Portfolio">
     <img src="https://img.shields.io/badge/Portfolio-007ACC?style=for-the-badge&logo=firefox&logoColor=white" />
   </a>
   <a href="https://ibrohim.work/CV" title="Resume / CV">
