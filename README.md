@@ -169,7 +169,7 @@
   <a href="https://ibrohim-b.github.io" title="Portfolio">
     <img src="https://img.shields.io/badge/Portfolio-007ACC?style=for-the-badge&logo=firefox&logoColor=white" />
   </a>
-  <a href="https://drive.google.com/file/d/1NWXkb8D12LFrONFAqrPQonnEuHzKR5XC/view?usp=sharing" title="Resume / CV">
+  <a href="https://ibrohim.work/CV" title="Resume / CV">
     <img src="https://img.shields.io/badge/CV-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV" />
   </a>
 </div>
